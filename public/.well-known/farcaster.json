@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "GigDrop",
+    "subtitle": "Built with Zara",
+    "description": "GigDrop is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://44be021d8b59402ea1e3004c559ae1f6-0qg3.vercel.app",
+    "splashImageUrl": "https://44be021d8b59402ea1e3004c559ae1f6-0qg3.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://44be021d8b59402ea1e3004c559ae1f6-0qg3.vercel.app/image.png",
+    "tagline": "GigDrop",
+    "screenshotUrls": [
+      "https://44be021d8b59402ea1e3004c559ae1f6-0qg3.vercel.app/screenshot.png",
+      "https://44be021d8b59402ea1e3004c559ae1f6-0qg3.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://44be021d8b59402ea1e3004c559ae1f6-0qg3.vercel.app/api/webhook"
+  }
+}

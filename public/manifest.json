@@ -1,0 +1,14 @@
+{
+  "name": "GigDrop",
+  "description": "GigDrop is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://44be021d-8b59-402e-a1e3-004c559ae1f6.vercel.app",
+  "properties": {
+    "app": {
+      "name": "GigDrop",
+      "description": "GigDrop is a Base Mini App built with Zara.",
+      "url": "https://44be021d-8b59-402e-a1e3-004c559ae1f6.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
