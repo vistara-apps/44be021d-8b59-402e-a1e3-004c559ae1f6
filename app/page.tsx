@@ -84,7 +84,7 @@ export default function HomePage() {
         <div className="flex items-center justify-between p-4 border-b border-gray-200">
           <div>
             <h1 className="text-xl font-semibold">Micro Gigs</h1>
-            <p className="text-sm text-muted">
+            <p className="text-sm text-muted-foreground">
               {gigs.length} gigs nearby
             </p>
           </div>
@@ -92,9 +92,9 @@ export default function HomePage() {
             <button
               onClick={() => setViewMode('map')}
               className={`px-3 py-1 rounded-md text-sm transition-colors duration-200 ${
-                viewMode === 'map' 
-                  ? 'bg-white shadow-sm text-primary' 
-                  : 'text-muted hover:text-foreground'
+                viewMode === 'map'
+                  ? 'bg-white shadow-sm text-primary'
+                  : 'text-muted-foreground hover:text-foreground'
               }`}
             >
               Map

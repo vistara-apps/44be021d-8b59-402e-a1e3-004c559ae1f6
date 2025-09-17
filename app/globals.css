@@ -3,10 +3,22 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --background: 210 40% 96.1%;
+    --foreground: 215 28.3% 17.5%;
+    --muted: 215 19.1% 43.1%;
+    --muted-foreground: 215 19.1% 43.1%;
+    --accent: 136 62.7% 52.2%;
+    --primary: 220 89.8% 46.5%;
+    --secondary: 210 40% 96.1%;
+    --border: 214 32% 91%;
+    --radius: 12px;
+  }
+
   * {
     @apply border-gray-200;
   }
-  
+
   body {
     @apply bg-background text-foreground;
     font-feature-settings: "rlig" 1, "calt" 1;
@@ -35,7 +47,7 @@
   }
   
   .chat-bubble-receiver {
-    @apply bg-gray-100 text-foreground rounded-lg px-4 py-2 max-w-xs;
+    @apply bg-muted text-foreground rounded-lg px-4 py-2 max-w-xs;
   }
 }
 
