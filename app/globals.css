@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .gig-card {
+    @apply bg-surface rounded-lg p-4 shadow-card border border-gray-100;
+  }
+  
+  .primary-button {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-medium transition-colors duration-200 hover:opacity-90 disabled:opacity-50;
+  }
+  
+  .accept-button {
+    @apply bg-accent text-white px-6 py-3 rounded-lg font-medium transition-colors duration-200 hover:opacity-90;
+  }
+  
+  .complete-button {
+    @apply bg-green-600 text-white px-6 py-3 rounded-lg font-medium transition-colors duration-200 hover:bg-green-700;
+  }
+  
+  .chat-bubble-sender {
+    @apply bg-primary text-white rounded-lg px-4 py-2 max-w-xs ml-auto;
+  }
+  
+  .chat-bubble-receiver {
+    @apply bg-gray-100 text-foreground rounded-lg px-4 py-2 max-w-xs;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.2s ease-in-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.2s ease-in-out;
+  }
+}
